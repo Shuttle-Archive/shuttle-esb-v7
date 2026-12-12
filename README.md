@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> This repository has been archived and is no longer maintained. The current documentation for the Shuttle projects, including `Shuttle.Hopper` (which superseded `Shuttle.Esb`), is at [pendel.co.za](https://pendel.co.za).
+
 Shuttle.Esb
 ===========
 
